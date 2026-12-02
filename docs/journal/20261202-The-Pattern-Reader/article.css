@@ -10,6 +10,7 @@
 .portrait-cover img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--brand-line)}
 .portrait-cover figcaption{font:11px/1.7 Arial,sans-serif;color:#a4936f;margin-top:12px}
 .feature-figure{margin:34px 0}
+.feature-figure--portrait{max-width:240px}
 .feature-figure img{display:block;width:100%;max-width:100%;height:auto;border:1px solid var(--brand-line)}
 .feature-figure figcaption{font:11px/1.7 Arial,sans-serif;color:#a4936f;margin-top:12px}
 .feature-table{margin:34px 0;border:1px solid var(--brand-line);padding:0 18px 6px}
