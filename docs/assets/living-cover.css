@@ -1,0 +1,96 @@
+.magazine-home { background: #100f0d; color: #f3eadb; }
+.magazine-home .mag-header { border-color: #3a3126; }
+.magazine-home .mag-header nav { font-size: .875rem; }
+
+.living-cover {
+  display: grid;
+  grid-template-columns: minmax(17rem, .72fr) minmax(0, 1.35fr);
+  align-items: center;
+  gap: clamp(1.5rem, 4.5vw, 5rem);
+  max-width: 100rem;
+  min-height: min(49rem, calc(100svh - 6rem));
+  margin-inline: auto;
+  padding: clamp(2.75rem, 7vw, 7rem) 6%;
+}
+.cover-kicker, .cover-art figcaption {
+  font: .75rem/1.5 ui-monospace, monospace;
+  color: #d6b775;
+}
+.cover-kicker { text-transform: uppercase; letter-spacing: .11em; }
+.cover-kicker span {
+  display: inline-block;
+  width: 1.1rem;
+  height: 1px;
+  margin: 0 .35rem .2rem;
+  background: currentColor;
+}
+.living-cover h1 {
+  margin-block: .19em .22em;
+  font: 400 clamp(3.65rem, 6.85vw, 8rem)/.86 Georgia, serif;
+  letter-spacing: -.075em;
+  color: #f3eadb;
+}
+.living-cover h1 em { display: block; color: #e3c68c; }
+.living-cover .cover-deck {
+  max-width: 29ch;
+  font-size: clamp(1.05rem, 1.45vw, 1.25rem);
+  line-height: 1.55;
+  color: #d3c7b5;
+}
+.living-cover .cover-byline { margin-top: .65rem; color: #c8baa6; }
+.cover-byline a { text-decoration: underline; text-underline-offset: .2em; }
+.cover-action {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  margin-top: 1.25rem;
+  padding-inline: 1rem;
+  background: #e3c68c;
+  color: #1b140b;
+  font-weight: 600;
+}
+.cover-action:hover { background: #f3dcac; }
+
+.cover-frame {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  background: #23180e;
+  outline: 1px solid #46392a;
+}
+.cover-frame img, .cover-frame canvas { display: block; width: 100%; height: 100%; }
+.cover-frame canvas { position: absolute; inset: 0; pointer-events: none; }
+.cover-art figcaption {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: .5rem 1rem;
+  margin-top: .65rem;
+  color: #c8baa6;
+}
+.cover-art button {
+  padding: .4rem 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+  cursor: pointer;
+}
+.magazine-home #journal { padding-top: 0; }
+
+@media (max-width: 52rem) {
+  .living-cover { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; min-height: auto; }
+  .living-cover h1 { font-size: clamp(3.3rem, 10.7vw, 6.7rem); }
+  .living-cover h1 em { display: inline; }
+  .living-cover .cover-deck { max-width: 41ch; }
+}
+@media (max-width: 28rem) {
+  .magazine-home .mag-header nav { gap: .75rem; font-size: .8rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cover-frame canvas, .cover-art button { display: none; }
+}
